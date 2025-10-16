@@ -1,0 +1,15 @@
+*.env
+build/Dockerfile*
+README.md
+tmp
+.tmp
+.gitlab-ci*
+.helm*
+.git
+.idea
+.gitignore
+.dockerignore
+.task
+.deployments
+.config
+.coverage.out
